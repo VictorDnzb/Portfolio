@@ -1,1 +1,7 @@
-# Portif-lio
+Opa, me chamo Victor Diniz e sou estudante de programação e este projeto consiste no desenvolvimento de um site de portfólio utilizando Python com Flask no back-end e HTML, CSS e Tailwind CSS no front-end. O objetivo do projeto é apresentar meus conhecimentos técnicos, projetos desenvolvidos e minha evolução na área de desenvolvimento de sistemas, aplicando boas práticas de organização de código, responsividade e design moderno.
+
+Para executar este site em sua máquina, é necessário ter o Python instalado. Caso ainda não possua, acesse o site oficial do Python (python.org), faça o download da versão mais recente e, durante a instalação, marque a opção “Add Python to PATH” para garantir que o Python funcione corretamente no terminal. Após a instalação, verifique se deu tudo certo executando o comando python --version no terminal.
+
+Com o Python instalado, recomenda-se criar um ambiente virtual para isolar as dependências do projeto. Em seguida, instale os pacotes necessários utilizando o pip, principalmente o Flask, que é o framework responsável por executar a aplicação web. Caso o projeto possua um arquivo requirements.txt, basta executar o comando pip install -r requirements.txt para instalar todas as dependências automaticamente.
+
+Após a instalação das dependências, basta iniciar o servidor Flask pelo terminal e acessar o endereço local indicado (geralmente http://127.0.0.1:5000) no navegador. Assim, o site estará em funcionamento, permitindo a visualização completa do portfólio desenvolvido com Python Flask e estilizado com Tailwind CSS, HTML e CSS.
